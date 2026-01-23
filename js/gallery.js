@@ -1,12 +1,12 @@
 const images = [
   {
     preview:
-      '../photo/syljanka/s001.jfif',
+      '/photo/syljanka/s001.jfif',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'Полісся',
       type: 'Силянка',
       price: '800 грн',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ '/photo/syljanka/s021.jpg', '/photo/syljanka/s022.jpg']
   },
   {
     preview:
