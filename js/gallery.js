@@ -1,7 +1,7 @@
 const images = [
   {
     preview:
-      '../../photo/syljanka/s001.jfif',
+      'CraftByDaniela/photo/syljanka/s001.jfif',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'Полісся',
       type: 'Силянка',
