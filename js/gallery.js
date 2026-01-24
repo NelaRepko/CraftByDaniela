@@ -6,20 +6,20 @@ const images = [
       title: 'Полісся',
       type: 'Силянка',
       price: '800 грн',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../     photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './    photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../../photo/syljanka/s002.jpg',
+      './photo/syljanka/s002.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'Полісся',
       type: 'Силянка',
       price: '1800 грн',
-  addPhoto: [ '../photo/syljanka/s018.jpg']
+  addPhoto: [ './photo/syljanka/s018.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s003.jpg',
+      './photo/syljanka/s003.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'Полісся',
       type: 'Силянка',
@@ -27,125 +27,125 @@ const images = [
   },
   {
     preview:
-      '../photo/syljanka/s004.jpg',
+      './photo/syljanka/s004.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'широка біла',
       type: 'Силянка',
       price: '2000 грн',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
 },
   {
     preview:
-      '../photo/syljanka/s005.jpg',
+      './photo/syljanka/s005.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'широка мокрий асфальт',
       type: 'Силянка',
       price: '1000 грн',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
 },
   {
     preview:
-      '../photo/syljanka/s006.jpg',
+      './photo/syljanka/s006.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
       price: '1000 грн',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s007.jpg',
+      './photo/syljanka/s007.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg'] 
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg'] 
   },
   {
     preview:
-      '../photo/syljanka/s008.jpg',
+      './photo/syljanka/s008.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']      
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']      
   },
   {
     preview:
-      '../photo/syljanka/s009.jpg',
+      './photo/syljanka/s009.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s010.jpg',
+      './photo/syljanka/s010.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s011.jpg',
+      './photo/syljanka/s011.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s012.jpg',
+      './photo/syljanka/s012.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s013.jpg',
+      './photo/syljanka/s013.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg', '../photo/syljanka/s019.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg', './photo/syljanka/s019.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s014.jpg',
+      './photo/syljanka/s014.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s015.jpg',
+      './photo/syljanka/s015.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg']
   },
   {
     preview:
-      '../photo/syljanka/s016.jpg',
-      description: 'Силянка з якісного чеського бісеру Presioza',
-      type: 'Силянка',
-  },
-  {
-    preview:
-      '../photo/syljanka/s017.jpg',
-      description: 'Силянка з якісного чеського бісеру Presioza',
-      type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg']
-  },
-  {
-    preview:
-      '../photo/syljanka/s018.jpg',
-      description: 'Силянка з якісного чеського бісеру Presioza',
-      type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg', '../photo/syljanka/s022.jpg',  '../photo/syljanka/s020.jpg']
-  },
-  {
-    preview:
-      '../photo/syljanka/s019.jpg',
+      './photo/syljanka/s016.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
   },
   {
     preview:
-      '../photo/syljanka/s020.jpg',
+      './photo/syljanka/s017.jpg',
       description: 'Силянка з якісного чеського бісеру Presioza',
       type: 'Силянка',
-      addPhoto: [ '../photo/syljanka/s021.jpg']
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg']
+  },
+  {
+    preview:
+      './photo/syljanka/s018.jpg',
+      description: 'Силянка з якісного чеського бісеру Presioza',
+      type: 'Силянка',
+      addPhoto: [ './photo/syljanka/s021.jpg', './photo/syljanka/s022.jpg',  './photo/syljanka/s020.jpg']
+  },
+  {
+    preview:
+      './photo/syljanka/s019.jpg',
+      description: 'Силянка з якісного чеського бісеру Presioza',
+      type: 'Силянка',
+  },
+  {
+    preview:
+      './photo/syljanka/s020.jpg',
+      description: 'Силянка з якісного чеського бісеру Presioza',
+      type: 'Силянка',
+      addPhoto: [ './photo/syljanka/s021.jpg']
   },
 ];
 
