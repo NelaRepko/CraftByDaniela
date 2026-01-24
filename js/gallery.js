@@ -19,7 +19,7 @@ const images = [
   },
   {
     preview:
-      './photo/syljanka/s003.jpg',
+     './photo/syljanka/s001.jfif',
       description: 'Силянка з якісного чеського бісеру Presioza',
       title: 'Полісся',
       type: 'Силянка',
